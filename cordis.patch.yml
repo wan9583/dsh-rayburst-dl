@@ -1,0 +1,7 @@
+# dsh-rayburst-dl bundle layer.
+#
+# 挂载后提供：三个 AI 工具 + 一条 /api/raydl.* 通道 + 左侧栏「下载」面板。
+# 本行不声明 Config schema，id 只是条目名。
+- insert:
+    - id: rayburst-dl
+      name: dsh-rayburst-dl
